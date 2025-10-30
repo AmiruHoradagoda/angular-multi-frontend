@@ -1,0 +1,12 @@
+repo-host/node_modules
+repo-host/.angular
+repo-host/.vscode
+repo-mfe1/node_modules
+repo-mfe1/.angular
+repo-mfe1/.vscode
+repo-mfe2/node_modules
+repo-mfe2/.angular
+repo-mfe2/.vscode
+repo-mfe3/node_modules
+repo-mfe3/.angular
+repo-mfe3/.vscode
